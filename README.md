@@ -32,6 +32,7 @@ Feel free to reach out or follow me on my journey:
 - GitHub: https://github.com/ShivanshPawar
 - LinkedIn: www.linkedin.com/in/shivansh-pawar-853355322
 - Portfolio: Coming soon! 🌐
+- E-mail: pawarshivansh93@gmail.com
 
 > “Code is like humor. When you have to explain it, it’s bad.” – Cory House
 
