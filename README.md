@@ -1,41 +1,104 @@
-# 👋 Hey there! I'm Shivansh Pawar — A Passionate Learner & Developer 🚀
+# Hey, I'm Shivansh Pawar 👋
 
-🎓 I'm currently a college student diving deep into the world of **Web Development**, with a strong passion for building beautiful, functional, and dynamic web experiences.
+### Full Stack Developer • MERN • GenAI • UI/UX
 
-## 💻 What I'm Learning
-I’m currently on an exciting journey mastering the **MERN Stack**:
-- **MongoDB** 🟢
-- **Express.js** ⚙️
-- **React.js** ⚛️
-- **Node.js** 🌐
+I'm a developer who enjoys turning ideas into products.
 
-Along the way, I’ve built a solid foundation in:
-- **HTML**, **CSS**, and **JavaScript** (vanilla & beyond)
-- **Frontend animation magic** with **GSAP**
-- Programming languages like **Java** and **Python**
+Currently focused on building full-stack applications with the MERN stack, exploring Generative AI, and creating intuitive user experiences through thoughtful design.
 
-## 🌟 What I Can Do
-- Craft responsive, engaging frontend UIs 💡  
-- Add fluid animations with GSAP for an enhanced user experience 🎨  
-
-## 🚧 Projects in Progress
-- Creative frontend projects with smooth animations, responsive layouts, and modern UI designs 🎨💻 
-- Real-world MERN stack projects coming soon... stay tuned! 👀
-
-## 📚 Always Learning
-I believe in **learning by building**. I’m constantly improving my skills by creating projects, collaborating with peers, and absorbing everything I can about the web and programming.
+I believe the best way to learn is by building, so most of my time is spent creating projects, experimenting with new technologies, and improving my problem-solving skills.
 
 ---
 
-## 📬 Let's Connect!
-Feel free to reach out or follow me on my journey:
-- GitHub: https://github.com/ShivanshPawar
-- LinkedIn: www.linkedin.com/in/shivansh-pawar-853355322
-- Portfolio: Coming soon! 🌐
-- E-mail: pawarshivansh93@gmail.com
+## What I'm Working On
 
-> “Code is like humor. When you have to explain it, it’s bad.” – Cory House
+* 🚀 Building full-stack web applications
+* 🤖 Exploring AI-powered products and workflows
+* 🎨 Improving UI/UX design skills
+* 📚 Strengthening DSA and software engineering fundamentals
+* 💡 Turning project ideas into real-world solutions
 
 ---
 
-⭐ Thanks for visiting my profile! Drop a ⭐ if you like my work or want to connect and collaborate.
+## Programming Languages & Technologies
+
+### Languages
+
+* JavaScript
+* Python
+* Java
+* HTML5
+* CSS3
+
+### Frontend
+
+* React.js
+* Tailwind CSS
+* Responsive Design
+* UI/UX Design
+
+### Backend
+
+* Node.js
+* Express.js
+* REST APIs
+
+### Database
+
+* MongoDB
+
+### Tools & Platforms
+- Git
+- GitHub
+- VS Code
+- Postman
+- Figma
+- Vercel
+- Render
+
+### AI & Development Tools
+
+* ChatGPT
+* Claude
+* Gemini
+* Cursor AI
+* GitHub Copilot
+* Prompt Engineering
+
+---
+
+## Philosophy
+
+The goal isn't just to learn technologies.
+
+The goal is to understand how great products are built.
+
+---
+
+## Beyond Coding
+
+Outside of development, I enjoy exploring emerging technologies, experimenting with AI, improving my design skills, and learning from builders who are creating impactful products.
+
+I'm always curious about how technology can solve real-world problems and create better experiences for people.
+
+---
+
+## Current Learning Path
+
+MERN → UI/UX → GenAI → System Design
+
+Every project is another step toward becoming a better engineer.
+
+---
+
+## Let's Connect
+
+I'm always interested in connecting with developers, creators, and people building interesting things.
+
+Whether it's a project, collaboration, internship opportunity, or simply a conversation about technology, feel free to reach out.
+
+💬 Open to Collaborations & Opportunities
+
+---
+
+> Building. Learning. Improving. Every day. 🚀
