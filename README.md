@@ -4,7 +4,7 @@
 
 I'm a Full-Stack Developer specializing in the MERN stack and Generative AI, with hands-on experience building end-to-end web applications. My expertise spans frontend development, backend architecture, database design, REST APIs, authentication and authorization, real-time communication, and third-party API integrations.
 
-[LinkedIn](https://www.linkedin.com/in/shivansh-pawar-853355322/) · [GitHub repositories](https://github.com/shivanshpawar/)
+[LinkedIn](https://www.linkedin.com/in/shivansh-pawar-853355322/)
 
 ## Selected work
 
@@ -16,7 +16,7 @@ A chat workspace with interchangeable Gemini and Groq providers, persistent conv
 `React` `Redux Toolkit` `Express` `MongoDB` `Gemini` `Groq`
 
 ### [VerifiX](https://github.com/shivanshpawar/VerifiX-AI)
-**AI-powered image authenticity analysis** · [Live demo](https://verifix.onrender.com)
+**AI-Powered Deepfake Detection Platform** · [Live demo](https://verifix.onrender.com)
 
 An image-verification application that integrates Reality Defender with Gemini-generated reports. Uses SHA-256 image hashing and cached analysis results to avoid redundant detection requests, with guest scanning and authenticated scan history.
 
@@ -47,7 +47,6 @@ Node.js · Express · MongoDB · Mongoose · PostgreSQL · REST APIs · SSE · S
 **AI & integrations**
 
 <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/gemini-color.svg" alt="Google Gemini" width="40" height="40" />
-&nbsp;
 <img src="https://raw.githubusercontent.com/SmartScaleAI/statussy/main/public/logos/groq.svg?utm_source=chatgpt.com" alt="Groq" width="40" height="40" />
 
 Google Gemini · Groq · Reality Defender · ImageKit
@@ -65,9 +64,7 @@ Git · GitHub · Postman · Figma · Vercel · Render · VS Code
 **AI-assisted development**
 
 <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/codex-color.svg" alt="OpenAI Codex" width="40" height="40" />
-&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/dark/githubcopilot.png" /><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/githubcopilot.png" alt="GitHub Copilot" width="40" height="40" /></picture>
-&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/dark/cursor.png" /><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/cursor.png" alt="Cursor" width="40" height="40" /></picture>
 
 OpenAI Codex · GitHub Copilot · Cursor
