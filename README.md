@@ -48,7 +48,7 @@ Node.js · Express · MongoDB · Mongoose · PostgreSQL · REST APIs · SSE · S
 
 <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/gemini-color.svg" alt="Google Gemini" width="40" height="40" />
 &nbsp;
-<img src="[https://cdn.simpleicons.org/groq/F55036](https://raw.githubusercontent.com/SmartScaleAI/statussy/main/public/logos/groq.svg?utm_source=chatgpt.com)" alt="Groq" width="40" height="40" />
+<img src="https://raw.githubusercontent.com/SmartScaleAI/statussy/main/public/logos/groq.svg?utm_source=chatgpt.com" alt="Groq" width="40" height="40" />
 
 Google Gemini · Groq · Reality Defender · ImageKit
 
