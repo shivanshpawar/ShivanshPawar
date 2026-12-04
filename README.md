@@ -7,7 +7,7 @@ I'm a Full-Stack Developer specializing in the MERN stack and Generative AI, wit
 
 I enjoy building AI-powered products that bring together software engineering, modern technologies, and thoughtful user experiences.
 
-[LinkedIn](https://www.linkedin.com/in/shivansh-pawar-853355322/) · [GitHub Repositories](https://github.com/shivanshpawar?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/shivanshpawar/) · [GitHub Repositories](https://github.com/shivanshpawar?tab=repositories)
 
 ## Selected Work
 
@@ -86,6 +86,6 @@ OpenAI Codex · GitHub Copilot · Cursor
 
 I'm open to full-stack development and Generative AI opportunities, open-source contributions, and collaborations with people building interesting products.
 
-Have an idea, an opportunity, or something worth building together? Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/shivansh-pawar-853355322/).
+Have an idea, an opportunity, or something worth building together? Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/shivanshpawar/).
 
 If you find any of my projects interesting or useful, consider dropping a ⭐ on the repository. Your support is always appreciated.
